@@ -29,13 +29,13 @@ Then open AutoCAD and ask Claude to draw a room.
 - Whole apartments: list several rooms with shared walls in one file.
 
 ## Want the full toolkit?
-**Interior Designer AI Toolkit** adds a **priced Bill of Quantities in Excel** (Arabic or English) made from the *same* room file: flooring, tiles, paint, ceilings, doors, windows, AC, kitchens, wardrobes, with waste, profit and VAT. Draw it and price it in one go. *(link to your store)*
+**Interior Designer AI Toolkit** adds a **priced Bill of Quantities in Excel** (Arabic or English) made from the *same* room file: flooring, tiles, paint, ceilings, doors, windows, AC, kitchens, wardrobes, with waste, profit and VAT. Draw it and price it in one go. 👉 **[Get it on Gumroad](https://amrohdisham.gumroad.com/l/interior-ai-toolkit)**
 
 ---
 
 ## بالعربي
 **ارسم غرفك على AutoCAD بالكلام.** بتوصف الغرفة لـ Claude، وهو بيرسمها على الأوتوكاد مع الحيطان والأبواب والشبابيك والأبعاد واسم الغرفة ومساحتها، وكل عنصر على layer لحاله.
 
-**المتطلبات:** ويندوز، و AutoCAD كامل (مش LT)، و Claude Code. النسخة المجانية بترسم. والنسخة الكاملة **Interior Designer AI Toolkit** بتطلّعلك كمان **جدول كميات وتسعير Excel بالعربي** من نفس الملف.
+**المتطلبات:** ويندوز، و AutoCAD كامل (مش LT)، و Claude Code. النسخة المجانية بترسم. والنسخة الكاملة **Interior Designer AI Toolkit** بتطلّعلك كمان **جدول كميات وتسعير Excel بالعربي** من نفس الملف. 👉 [اشتريها من هون](https://amrohdisham.gumroad.com/l/interior-ai-toolkit)
 
 License: MIT © Perfect 360
