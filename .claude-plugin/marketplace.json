@@ -1,0 +1,13 @@
+{
+    "name":  "interior-ai-tools",
+    "owner":  {
+                  "name":  "Perfect 360"
+              },
+    "plugins":  [
+                    {
+                        "description":  "Draw room floor plans in AutoCAD with Claude.",
+                        "name":  "interior-room-drafter",
+                        "source":  "./"
+                    }
+                ]
+}

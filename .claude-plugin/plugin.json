@@ -1,0 +1,8 @@
+{
+    "author":  {
+                   "name":  "Perfect 360"
+               },
+    "description":  "Draw room floor plans in AutoCAD from a plain-language description: walls, doors, windows, dimensions, labels.",
+    "name":  "interior-room-drafter",
+    "version":  "1.0.0"
+}
